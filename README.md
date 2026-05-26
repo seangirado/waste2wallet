@@ -45,4 +45,8 @@ Collectors submit waste at verified junkshops, triggering Soroban smart contract
 ```bash
 soroban contract build
 
+#deployed contract
 CBWU556XY4F3QEXTDVQZ2FMWWLRCX6JW76SYYG4M3ELSEPRT5KVZ3KIN
+
+#proof
+![alt text](Screenshot.png)
